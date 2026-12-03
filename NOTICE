@@ -1,0 +1,11 @@
+libpetri
+Copyright (c) the libpetri authors (upstream: https://github.com/debe/libpetri)
+
+This repository is a fork of libpetri, licensed under the Apache License,
+Version 2.0 (see LICENSE). The fork is maintained by the pflow project
+(https://github.com/pflow-xyz/libpetri). Its customizations live on the
+`pflow` branch and are limited to documentation (docs/PFLOW.md) and this
+NOTICE file; the pflow <-> libpetri bridge is a separate crate in
+https://github.com/pflow-xyz/pflow-rs (crates/pflow-libpetri), which depends on
+the libpetri Rust crates unmodified. Upstream copyright and license notices in
+every source file are retained.
